@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BUVVide Google meklēšanā: tagad pret pirms 3 nedēļām</title>
+<meta name="theme-color" content="#0b3a28">
+<style>
+:root{--g:#0b3a28;--g2:#14523a;--y:#fdf86a;--ink:#16201b;--mut:#5d6b63;--line:#e3e8e4;--bg:#f6f7f4;--old:#6fa58a}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+header{background:var(--g);color:#fff;padding:28px 20px 76px}
+.wrap{max-width:1040px;margin:0 auto}
+.brand{font-weight:800;letter-spacing:.04em;font-size:15px;opacity:.9}
+.brand b{background:var(--y);color:var(--g);padding:2px 7px;border-radius:5px;margin-right:6px}
+h1{font-size:clamp(24px,4.2vw,40px);line-height:1.12;margin:14px 0 8px;font-weight:800;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--y)}
+.sub{opacity:.82;font-size:15px;line-height:1.5;max-width:720px}
+main{margin-top:-52px;padding:0 20px 40px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kpi{background:#fff;border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 2px rgba(11,58,40,.06),0 8px 24px rgba(11,58,40,.07)}
+.kpi .l{font-size:13px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.kpi .v{display:flex;align-items:baseline;gap:8px;margin-top:8px;flex-wrap:wrap}
+.kpi .from{font-size:20px;color:var(--mut);font-weight:600}
+.kpi .arr{color:var(--mut)}
+.kpi .to{font-size:34px;font-weight:800;color:var(--g)}
+.kpi .d{display:inline-block;margin-top:8px;background:var(--y);color:var(--g);font-weight:800;font-size:14px;padding:3px 9px;border-radius:999px}
+.kpi .n{font-size:12.5px;color:var(--mut);margin-top:8px;line-height:1.4}
+.card{background:#fff;border-radius:16px;margin-top:16px;padding:20px 18px 14px;box-shadow:0 1px 2px rgba(11,58,40,.06),0 8px 24px rgba(11,58,40,.07)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top h2{margin:0;font-size:19px}
+.tabs{display:inline-flex;background:#eef1ee;border-radius:999px;padding:4px}
+.tabs button{border:0;background:transparent;font:inherit;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;color:var(--mut);cursor:pointer;min-height:40px}
+.tabs button[aria-pressed=true]{background:var(--g);color:#fff}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:12px 0 4px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.chart{position:relative;margin-top:6px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;line-height:1.45;padding:8px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-100%);opacity:0;transition:opacity .12s}
+.tip b{color:var(--y)}
+.cap{font-size:15px;line-height:1.6;color:var(--ink);margin:14px 2px 4px}
+.cap strong{color:var(--g)}
+.note{font-size:12.5px;color:var(--mut);margin:10px 2px 0;line-height:1.5}
+footer{text-align:center;color:var(--mut);font-size:12.5px;padding:8px 20px 28px}
+@media(max-width:720px){.kpis{grid-template-columns:1fr}.kpi .to{font-size:30px}header{padding-bottom:70px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><b>BUVVide</b> SEO</div>
+<h1>Google meklēšanā: <em>tagad</em> pret pirms 3 nedēļām</h1>
+<div class="sub">Google Search Console dati par www.buvvide.lv un buvvide.lv kopā. Salīdzinātas divas nedēļas ar 3 nedēļu starpību: 17.–23.11. un 8.–14.12.2026.</div>
+</div></header>
+<main><div class="wrap">
+<section class="kpis">
+ <div class="kpi"><div class="l">Klikšķi no Google dienā</div><div class="v"><span class="from" id="k1f"></span><span class="arr">→</span><span class="to" id="k1t"></span></div><span class="d" id="k1d"></span><div class="n">Cik reizes dienā cilvēki no Google atvēra veikalu.</div></div>
+ <div class="kpi"><div class="l">Rādījumi Google dienā</div><div class="v"><span class="from" id="k2f"></span><span class="arr">→</span><span class="to" id="k2t"></span></div><span class="d" id="k2d"></span><div class="n">Cik reizes dienā veikals parādījās meklēšanas rezultātos.</div></div>
+ <div class="kpi"><div class="l">Pret laiku pirms pārcelšanas</div><div class="v"><span class="from">23</span><span class="arr">→</span><span class="to" id="k3t"></span></div><span class="d" id="k3d"></span><div class="n">Klikšķi dienā: 27.08.–16.11. vidēji 23,3; pēdējā nedēļā 39.</div></div>
+</section>
+<section class="card">
+ <div class="top"><h2 id="ctitle">Klikšķi pa dienām</h2>
+  <div class="tabs" role="group" aria-label="Rādītājs"><button type="button" data-m="c" aria-pressed="true">Klikšķi</button><button type="button" data-m="i" aria-pressed="false">Rādījumi</button></div></div>
+ <div class="legend"><span><i style="background:var(--old)"></i>Pirms 3 nedēļām (17.–23.11.)</span><span><i style="background:#c9d3cd"></i>Starplaiks</span><span><i style="background:var(--y);outline:1px solid #d8d24a"></i>Tagad (8.–14.12.)</span><span id="lgBase"><i style="background:none;border-top:2px dashed var(--g);height:0;border-radius:0;vertical-align:3px"></i>Vidēji pirms pārcelšanas (23,3)</span></div>
+ <div class="chart" id="chart"><div class="tip" id="tip"></div></div>
+ <p class="cap"><strong>Ko tas nozīmē:</strong> pirms 3 nedēļām BUVVide no Google saņēma vidēji <b id="c1"></b> klikšķus dienā, tagad <b id="c2"></b>. Google veikalu rāda biežāk: <b id="c3"></b> rādījumi dienā pret <b id="c4"></b>. Google pārnes rezultātus uz www.buvvide.lv, tāpēc abas adreses skaitītas kopā. Labākā nedēļa līdz šim bija 1.–7.12. ar 45 klikšķiem dienā.</p>
+ <p class="note">Avots: Google Search Console, veiktspēja meklēšanā (tīmekļa meklēšana), www.buvvide.lv + buvvide.lv, dati līdz 14.12.2026. Google datus rāda ar 2 dienu nobīdi. Pieskarieties stabiņam vai uzvediet peli, lai redzētu dienas skaitļus.</p>
+</section>
+</div></main>
+<footer>Sagatavoja Artūrs Vasiļjans · 16.12.2026</footer>
+<script>
+const D = [{"d": "2026-11-17", "cw": 14, "ca": 21, "iw": 624, "ia": 757}, {"d": "2026-11-18", "cw": 13, "ca": 13, "iw": 480, "ia": 649}, {"d": "2026-11-19", "cw": 18, "ca": 19, "iw": 819, "ia": 881}, {"d": "2026-11-20", "cw": 19, "ca": 9, "iw": 616, "ia": 734}, {"d": "2026-11-21", "cw": 14, "ca": 14, "iw": 732, "ia": 755}, {"d": "2026-11-22", "cw": 21, "ca": 24, "iw": 757, "ia": 705}, {"d": "2026-11-23", "cw": 25, "ca": 15, "iw": 1051, "ia": 760}, {"d": "2026-11-24", "cw": 38, "ca": 12, "iw": 1143, "ia": 758}, {"d": "2026-11-25", "cw": 28, "ca": 11, "iw": 1063, "ia": 586}, {"d": "2026-11-26", "cw": 35, "ca": 9, "iw": 1147, "ia": 583}, {"d": "2026-11-27", "cw": 27, "ca": 5, "iw": 1049, "ia": 423}, {"d": "2026-11-28", "cw": 18, "ca": 5, "iw": 1046, "ia": 370}, {"d": "2026-11-29", "cw": 30, "ca": 7, "iw": 1263, "ia": 376}, {"d": "2026-11-30", "cw": 37, "ca": 7, "iw": 1608, "ia": 412}, {"d": "2026-12-01", "cw": 57, "ca": 10, "iw": 1843, "ia": 348}, {"d": "2026-12-02", "cw": 43, "ca": 6, "iw": 1662, "ia": 252}, {"d": "2026-12-03", "cw": 44, "ca": 5, "iw": 1535, "ia": 245}, {"d": "2026-12-04", "cw": 25, "ca": 3, "iw": 1324, "ia": 161}, {"d": "2026-12-05", "cw": 26, "ca": 1, "iw": 1530, "ia": 133}, {"d": "2026-12-06", "cw": 41, "ca": 1, "iw": 1536, "ia": 150}, {"d": "2026-12-07", "cw": 49, "ca": 2, "iw": 1811, "ia": 150}, {"d": "2026-12-08", "cw": 42, "ca": 5, "iw": 1640, "ia": 109}, {"d": "2026-12-09", "cw": 49, "ca": 4, "iw": 1805, "ia": 133}, {"d": "2026-12-10", "cw": 45, "ca": 3, "iw": 1864, "ia": 154}, {"d": "2026-12-11", "cw": 25, "ca": 1, "iw": 1776, "ia": 170}, {"d": "2026-12-12", "cw": 23, "ca": 1, "iw": 1554, "ia": 114}, {"d": "2026-12-13", "cw": 27, "ca": 2, "iw": 1535, "ia": 131}, {"d": "2026-12-14", "cw": 45, "ca": 2, "iw": 1637, "ia": 170}];
+const BASE_C = 23.3;
+const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+const wk = (a,b,k) => D.slice(a,b).reduce((s,r)=>s+r[k+'w']+r[k+'a'],0)/7;
+const c1=wk(0,7,'c'), c2=wk(21,28,'c'), i1=wk(0,7,'i'), i2=wk(21,28,'i');
+const pct=(a,b)=>'+'+Math.round((b/a-1)*100)+' %';
+k1f.textContent=Math.round(c1); k1t.textContent=Math.round(c2); k1d.textContent=pct(c1,c2);
+k2f.textContent=fmt(Math.round(i1)); k2t.textContent=fmt(Math.round(i2)); k2d.textContent=pct(i1,i2);
+k3t.textContent=Math.round(c2); k3d.textContent=pct(BASE_C,c2);
+document.getElementById('c1').textContent=Math.round(c1); document.getElementById('c2').textContent=Math.round(c2);
+document.getElementById('c3').textContent=fmt(Math.round(i2)); document.getElementById('c4').textContent=fmt(Math.round(i1));
+const mon=['jan','feb','mar','apr','mai','jūn','jūl','aug','sep','okt','nov','dec'];
+const dn=['sv','pr','ot','tr','ce','pk','se'];
+function lab(s){const t=new Date(s+'T12:00:00');return t.getDate()+'. '+mon[t.getMonth()];}
+let M='c';
+const el=document.getElementById('chart'), tip=document.getElementById('tip');
+function draw(){
+ const W=1000,H=360,pl=46,pr=10,pt=28,pb=44, n=D.length, cw=(W-pl-pr)/n;
+ const v=r=>r[M+'w']+r[M+'a'];
+ let max=Math.max(...D.map(v), M==='c'?BASE_C:0); const step=M==='c'?10:500; max=Math.ceil(max*1.08/step)*step;
+ const y=val=>pt+(H-pt-pb)*(1-val/max);
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${M==='c'?'Klikšķi':'Rādījumi'} pa dienām no 17.11. līdz 14.12.2026">`;
+ for(let g=0; g<=max; g+=step){ if(max/step>6 && (g/step)%2) continue; s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(g)}" y2="${y(g)}" stroke="#e3e8e4"/><text x="${pl-8}" y="${y(g)+4}" text-anchor="end" font-size="12" fill="#5d6b63">${fmt(g)}</text>`; }
+ for(let w=0; w<4; w++){ const a=w*7,b=a+7, avg=D.slice(a,b).reduce((q,r)=>q+v(r),0)/7, x1=pl+a*cw+2, x2=pl+b*cw-2;
+   s+=`<line x1="${x1}" x2="${x2}" y1="${y(avg)}" y2="${y(avg)}" stroke="${w===3?'#0b3a28':w===0?'#3f7a5e':'#8a9a91'}" stroke-width="2"/><text x="${(x1+x2)/2}" y="${y(avg)-7}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${w===3||w===0?'#0b3a28':'#5d6b63'}">vid. ${fmt(Math.round(avg))}</text>`; }
+ D.forEach((r,i)=>{ const val=v(r), x=pl+i*cw+cw*0.16, bw=cw*0.68, col=i<7?'#6fa58a':i>=21?'#fdf86a':'#c9d3cd', st=i>=21?' stroke="#cfc94a"':'';
+   s+=`<rect class="b" data-i="${i}" x="${x}" y="${y(val)}" width="${bw}" height="${y(0)-y(val)}" rx="3" fill="${col}"${st}/>`;
+   s+=`<rect class="hit" data-i="${i}" x="${pl+i*cw}" y="${pt}" width="${cw}" height="${H-pt-pb}" fill="transparent"/>`;
+   if(i%7===0||i===n-1){ s+=`<text x="${pl+i*cw+cw/2}" y="${H-pb+18}" text-anchor="middle" font-size="12" fill="#5d6b63">${lab(r.d)}</text>`; } });
+ if(M==='c'){ s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(BASE_C)}" y2="${y(BASE_C)}" stroke="#0b3a28" stroke-width="1.5" stroke-dasharray="6 5"/>`; }
+ s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(0)}" y2="${y(0)}" stroke="#9aa8a0"/></svg>`;
+ el.querySelectorAll('svg').forEach(n=>n.remove()); el.insertAdjacentHTML('afterbegin',s);
+ document.getElementById('lgBase').style.display=M==='c'?'':'none';
+ const svg=el.querySelector('svg');
+ function show(i,evt){ const r=D[i], t=new Date(r.d+'T12:00:00'), tot=v(r);
+   tip.innerHTML=`${dn[t.getDay()]}, ${lab(r.d)}<br><b>${fmt(tot)}</b> ${M==='c'?'klikšķi':'rādījumi'}<br>www ${fmt(r[M+'w'])} · bez www ${fmt(r[M+'a'])}`;
+   const bb=svg.getBoundingClientRect(), sc=bb.width/W, x=(pl+i*cw+cw/2)*sc, yy=y(tot)*sc;
+   tip.style.left=Math.min(Math.max(x,70),bb.width-70)+'px'; tip.style.top=(yy-8)+'px'; tip.style.opacity=1;
+   svg.querySelectorAll('.b').forEach(b=>b.style.opacity=(+b.dataset.i===i)?1:.55); }
+ function hide(){ tip.style.opacity=0; svg.querySelectorAll('.b').forEach(b=>b.style.opacity=1); }
+ svg.querySelectorAll('.hit').forEach(h=>{ h.addEventListener('mouseenter',e=>show(+h.dataset.i,e)); h.addEventListener('click',e=>show(+h.dataset.i,e)); });
+ svg.addEventListener('mouseleave',hide);
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{ M=b.dataset.m; document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b)); document.getElementById('ctitle').textContent=M==='c'?'Klikšķi pa dienām':'Rādījumi pa dienām'; draw(); }));
+draw();
+</script>
+</body>
+</html>
