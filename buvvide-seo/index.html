@@ -93,7 +93,7 @@ function draw(){
  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${M==='c'?'Klikšķi':'Rādījumi'} pa dienām no 17.11. līdz 14.12.2026">`;
  for(let g=0; g<=max; g+=step){ if(max/step>6 && (g/step)%2) continue; s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(g)}" y2="${y(g)}" stroke="#e3e8e4"/><text x="${pl-8}" y="${y(g)+4}" text-anchor="end" font-size="12" fill="#5d6b63">${fmt(g)}</text>`; }
  for(let w=0; w<4; w++){ const a=w*7,b=a+7, avg=D.slice(a,b).reduce((q,r)=>q+v(r),0)/7, x1=pl+a*cw+2, x2=pl+b*cw-2;
-   s+=`<line x1="${x1}" x2="${x2}" y1="${y(avg)}" y2="${y(avg)}" stroke="${w===3?'#0b3a28':w===0?'#3f7a5e':'#8a9a91'}" stroke-width="2"/><text x="${(x1+x2)/2}" y="${y(avg)-7}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${w===3||w===0?'#0b3a28':'#5d6b63'}">vid. ${fmt(Math.round(avg))}</text>`; }
+   s+=`<line x1="${x1}" x2="${x2}" y1="${y(avg)}" y2="${y(avg)}" stroke="${w===3?'#0b3a28':w===0?'#3f7a5e':'#8a9a91'}" stroke-width="2"/><text x="${(x1+x2)/2}" y="${y(avg)-7}" text-anchor="middle" font-size="12.5" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke" fill="${w===3||w===0?'#0b3a28':'#5d6b63'}">vid. ${fmt(Math.round(avg))}</text>`; }
  D.forEach((r,i)=>{ const val=v(r), x=pl+i*cw+cw*0.16, bw=cw*0.68, col=i<7?'#6fa58a':i>=21?'#fdf86a':'#c9d3cd', st=i>=21?' stroke="#cfc94a"':'';
    s+=`<rect class="b" data-i="${i}" x="${x}" y="${y(val)}" width="${bw}" height="${y(0)-y(val)}" rx="3" fill="${col}"${st}/>`;
    s+=`<rect class="hit" data-i="${i}" x="${pl+i*cw}" y="${pt}" width="${cw}" height="${H-pt-pb}" fill="transparent"/>`;
